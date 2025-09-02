@@ -1,0 +1,33 @@
+# Windsurf Terminal Fix - .gitignore
+
+# Logs y archivos de diagnóstico exportados
+windsurf-diagnostics_*.txt
+*.log
+
+# Archivos de configuración personal
+settings.json
+personal-settings.json
+*.backup
+
+# Archivos temporales de Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archivos temporales de PowerShell
+*.tmp
+*.temp
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes

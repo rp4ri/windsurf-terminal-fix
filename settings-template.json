@@ -1,0 +1,87 @@
+{
+    "// WINDSURF TERMINAL FIX CONFIGURATION": "Template optimizado para solucionar problemas de terminal en Windows",
+    "// Repository": "https://github.com/rp4ri/windsurf-terminal-fix",
+    "// Instructions": "1. Backup your current settings.json, 2. Customize paths below, 3. Copy to %APPDATA%\\Windsurf\\User\\settings.json",
+    
+    "// ==== TERMINAL CONFIGURATION ====": "Configuración principal para arreglar la terminal",
+    
+    "terminal.integrated.shellIntegration.enabled": false,
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "args": ["-NoProfile", "-NoLogo"],
+            "env": {
+                "PATH": "C:\\Program Files\\nodejs;C:\\Program Files\\Git\\cmd;C:\\Users\\${env:USERNAME}\\AppData\\Roaming\\npm;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\OpenTofu;${env:PATH}"
+            }
+        },
+        "Command Prompt": {
+            "path": "C:\\Windows\\System32\\cmd.exe",
+            "args": [],
+            "env": {
+                "PATH": "C:\\Program Files\\nodejs;C:\\Program Files\\Git\\cmd;C:\\Users\\${env:USERNAME}\\AppData\\Roaming\\npm;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\OpenTofu;${env:PATH}"
+            }
+        }
+    },
+    
+    "terminal.integrated.env.windows": {
+        "PATH": "C:\\Program Files\\nodejs;C:\\Program Files\\Git\\cmd;C:\\Users\\${env:USERNAME}\\AppData\\Roaming\\npm;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\OpenTofu;${env:PATH}"
+    },
+    
+    "// ==== ALTERNATIVE CONFIGURATIONS ====": "Descomenta estas opciones si la configuración principal no funciona",
+    
+    "// terminal.integrated.shellIntegration.enabled": true,
+    "// terminal.integrated.inheritEnv": true,
+    "// terminal.integrated.automationProfile.windows": {
+    "//     \"path\": \"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\"
+    "// },",
+    
+    "// ==== PATHS PERSONALIZABLES ====": "Ajusta estas rutas según tu instalación",
+    "// Node.js": "C:\\Program Files\\nodejs",
+    "// Git": "C:\\Program Files\\Git\\cmd", 
+    "// Python": "C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\Python\\Python313",
+    "// pnpm": "C:\\Users\\${env:USERNAME}\\AppData\\Roaming\\npm",
+    "// OpenTofu/Terraform": "C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\OpenTofu",
+    "// Docker": "C:\\Program Files\\Docker\\Docker\\resources\\bin",
+    "// VS Code": "C:\\Users\\${env:USERNAME}\\AppData\\Local\\Programs\\Microsoft VS Code\\bin",
+    
+    "// ==== CONFIGURACIÓN ADICIONAL RECOMENDADA ====": "Configuraciones opcionales pero útiles",
+    
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontFamily": "Cascadia Code, Consolas, 'Courier New', monospace",
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.cursorStyle": "line",
+    "terminal.integrated.rightClickBehavior": "copyPaste",
+    "terminal.integrated.confirmOnExit": "hasChildProcesses",
+    "terminal.integrated.persistentSessionReviveProcess": "onExitAndWindowClose",
+    
+    "// ==== CONFIGURACIONES DE WINDSURF ====": "Configuraciones específicas de Windsurf (puedes mantener las tuyas)",
+    
+    "windsurf.autocompleteSpeed": "fast",
+    "windsurf.autoExecutionPolicy": "off",
+    "windsurf.chatFontSize": "default",
+    "windsurf.rememberLastModelSelection": true,
+    "windsurf.openRecentConversation": true,
+    "windsurf.explainAndFixInCurrentConversation": true,
+    
+    "// ==== OTRAS CONFIGURACIONES ÚTILES ====": "Configuraciones generales que pueden ayudar",
+    
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": true
+    },
+    "git.autofetch": true,
+    "git.confirmSync": false,
+    
+    "// ==== INSTRUCCIONES DE INSTALACIÓN ====": {
+        "step1": "Hacer backup de tu settings.json actual: copy %APPDATA%\\Windsurf\\User\\settings.json %APPDATA%\\Windsurf\\User\\settings.json.backup",
+        "step2": "Personalizar las rutas PATH arriba según tu sistema",
+        "step3": "Copiar este archivo a: %APPDATA%\\Windsurf\\User\\settings.json",
+        "step4": "Reiniciar Windsurf completamente",
+        "step5": "Ejecutar: .\\windsurf_diagnostics.ps1 para verificar",
+        "troubleshooting": "Si no funciona, cambiar terminal.integrated.shellIntegration.enabled a true"
+    }
+}
